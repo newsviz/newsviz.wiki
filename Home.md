@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/iggisv9t/temp/master/news_viz_logo_eye.svg" alt="LOGO" width="300"/>  
+<img src="https://raw.githubusercontent.com/newsviz/newsviz.github.io/master/pics/news_viz_logo_eye.svg" alt="LOGO" width="300"/>    
 
 Вы находитесь в репозитории проекта визуализации новостей рунета.
 Проект создан в рамках инициативы внутри ods.ai -- ML4SG (Machine Learning 4 Social Good).
