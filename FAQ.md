@@ -1,9 +1,7 @@
 # Часто Задаваемые Вопросы
 
 **Q: Как получить данные?**  
-A:
-
-Сырые данные и то, что относится к старому репозиторию тут https://github.com/ods-ai-ml4sg/proj_news_viz/releases
+A: Сырые данные и то, что относится к старому репозиторию тут https://github.com/ods-ai-ml4sg/proj_news_viz/releases
 
 Данные (и модели) для воспроизведения первой рабочей версии тут https://drive.google.com/drive/folders/14XLfeHWriJl2_CWQ-QAhOA_UW2OcY24A?usp=sharing
 
