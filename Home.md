@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/newsviz/newsviz.github.io/master/pics/news_viz_logo_eye.svg" alt="LOGO" width="300"/>    
+<img src="https://raw.githubusercontent.com/newsviz/newsviz.github.io/master/pics/news_viz_logo_eye.svg" align="left" alt="LOGO" width="200"/></img>
 
 Вы находитесь в репозитории проекта визуализации новостей рунета.
 Проект создан в рамках инициативы внутри ods.ai -- ML4SG (Machine Learning 4 Social Good).
@@ -7,7 +7,10 @@
 
 Основная координация происходит внутри слака ODS и в ISSUES репозитория. 
 
+</br></br></br></br></br></br></br></br></br></br></br></br></br></br></br></br></br>
+
 # Цели проекта
+
 * Создание инструмента для анализа изменения во времени тем в текстах
 * Анализ новостей: появление и исчезновение тем новостей во времени
 
